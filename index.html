@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SimpleInvoice — Invoices Made Easy</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f9fafb;
+      color: #111827;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #111827;
+      color: white;
+      padding: 3rem 1rem;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      color: #d1d5db;
+      max-width: 600px;
+      margin: 0 auto 2rem;
+    }
+
+    .cta-btn {
+      background: #f97316; /* orange */
+      color: white;
+      padding: 0.9rem 1.5rem;
+      border: none;
+      border-radius: 6px;
+      font-size: 1rem;
+      cursor: pointer;
+      text-decoration: none;
+      margin: 0 0.5rem;
+    }
+
+    .cta-btn.secondary {
+      background: transparent;
+      border: 1px solid #f97316;
+      color: #f97316;
+    }
+
+    section {
+      padding: 4rem 1rem;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+
+    .feature-card {
+      background: white;
+      padding: 2rem;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    }
+
+    .feature-card h3 {
+      margin-top: 0;
+      color: #f97316;
+    }
+
+    .pricing {
+      background: #fff7ed;
+      border-radius: 8px;
+      padding: 3rem;
+      text-align: center;
+    }
+
+    .pricing h2 {
+      margin-top: 0;
+    }
+
+    .price {
+      font-size: 2.5rem;
+      color: #f97316;
+      margin: 1rem 0;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      color: #6b7280;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HERO -->
+  <header>
+    <h1>SimpleInvoice</h1>
+    <p>
+      Create professional invoices in seconds.  
+      No spreadsheets. No headaches. Built for small businesses.
+    </p>
+    <a href="#pricing" class="cta-btn">Get Started</a>
+    <a href="#features" class="cta-btn secondary">Learn More</a>
+  </header>
+
+  <!-- FEATURES -->
+  <section id="features">
+    <h2>Everything you need to get paid faster</h2>
+
+    <div class="features">
+      <div class="feature-card">
+        <h3>🧾 Instant Invoices</h3>
+        <p>Create clean, professional invoices in under a minute.</p>
+      </div>
+
+      <div class="feature-card">
+        <h3>📤 Easy Sharing</h3>
+        <p>Download PDFs or send invoices directly to clients.</p>
+      </div>
+
+      <div class="feature-card">
+        <h3>📊 Simple Tracking</h3>
+        <p>See which invoices are paid, unpaid, or overdue.</p>
+      </div>
+
+      <div class="feature-card">
+        <h3>🔒 Secure & Private</h3>
+        <p>Your data stays yours. No ads. No selling information.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section id="pricing">
+    <div class="pricing">
+      <h2>Simple pricing</h2>
+      <p>No contracts. Cancel anytime.</p>
+
+      <div class="price">$9 / month</div>
+
+      <p>
+        ✔ Unlimited invoices<br/>
+        ✔ PDF exports<br/>
+        ✔ Email support
+      </p>
+
+      <a href="#" class="cta-btn">Start Free Trial</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2025 SimpleInvoice · Built for small businesses
+  </footer>
+
+</body>
+</html>
